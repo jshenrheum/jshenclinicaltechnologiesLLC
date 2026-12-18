@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#0a0a0b">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="JShen Clinical Technologies is a clinician-founded studio building tools, educational experiences and research around clinical reasoning.">
 <title>JShen Clinical Technologies | Clinical reasoning, made visible</title>
@@ -84,6 +85,57 @@ h1,h2,h3{font-variation-settings:"opsz" 144;font-weight:350;letter-spacing:-.018
 @media(max-width:800px){.glow{animation:none;filter:blur(50px)}.glow.a{width:300px;height:300px}.glow.b{width:240px;height:240px}.glow.c{display:none}.reasoning-map{animation:none;backdrop-filter:none}.topbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:#0c222bf2}.topbar .nav{min-height:58px;padding:0;flex-wrap:nowrap}.topbar .nav-links a:not(.nav-contact){display:none}.topbar .nav-links{width:auto}.topbar .nav-contact{border:1px solid #597970!important;border-radius:999px;padding:7px 16px!important;font-size:.85rem}.approach:before{font-size:300px;right:-90px;top:-60px;opacity:.6}.marquee{padding:14px 0}.marquee-track{animation-duration:28s}.reveal{transform:translateY(20px)}.founder-id{padding-left:7px}.actions .cta{flex:1 1 auto}}
 @media(max-width:360px){.actions{flex-direction:column}.actions .cta{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}.reveal{opacity:1;transform:none}.dx-track i,.journey:after{transform:none}}
+/* ---- Black, gold & white theme ---- */
+:root{--ink:#0a0a0b;--sea:#141416;--deep:#0a0a0b;--sage:#cfb37a;--green:#8a6d3b;--gold:#c9a96e;--ivory:#ffffff}
+.hero{background:radial-gradient(ellipse at 93% 23%,#2a2622 0%,#141416 40%,#0a0a0b 100%)}
+.glow.a{background:#2a2622}.glow.b{background:#1a1a1c}.glow.c{background:#5a4a2a}
+.hero-copy h1 em{background-image:linear-gradient(100deg,#cfb37a 10%,#f2ead2 50%,#cfb37a 90%)}
+.hero-copy p,.map-node span,.hero-foot div,.contact p,.contact-actions span{color:#c9c6bf}
+.reasoning-map{background:linear-gradient(135deg,#141416e6,#0a0a0bf0);border-color:#c9a96e55}
+.map-node{border-color:#c9a96e2a;background:#ffffff08}.map-node.final strong{color:#cfb37a}
+.map-node:before{background:#141416;border-color:#cfb37a;box-shadow:0 0 0 4px #141416}
+.map-nodes:before{background:linear-gradient(#cfb37a66,#c9a96e77)}
+.cta{background:#cfb37a;color:#0a0a0b}.cta.outline{color:#f2f2ee;border-color:#c9a96e77;background:transparent}
+.marquee{background:#0a0a0bcc;color:#ecebe6}.topbar{background:#0a0a0bee!important}
+.approach{background:#f4f3f0;border-color:#f4f3f0}.approach:before{color:#c9a96e18}
+.principles li,.principles li:first-child{border-color:#c9a96e33}.principles i{background:#c9a96e}
+.contact{background:#141416}.contact-actions a{border-color:#c9a96e44;background:#ffffff06}
+.visual.reference{background:linear-gradient(135deg,#ffffff,#f4f3f0)}.visual.research{background:#f4f3f0}
+.visual.education{background:radial-gradient(ellipse at 74% 35%,#2a2622,#0a0a0b 70%)}
+.author-mark{background:radial-gradient(circle at 30% 25%,#2a2622,#0a0a0b 70%);color:#cfb37a}
+.dx-track i{background:#8a8a8a}.dx-track i.alt{background:#c9a96e}
+.brand-mark{border-color:#c9a96e}.brand-mark:before,.brand-mark:after{background:#c9a96e}
+.journey:after{background:#c9a96e}.journey-item:after{border-color:#c9a96e}
+.products{background:#fff}.founder{background:#fafaf8}
+.product{border-color:#e7e3da;box-shadow:0 8px 26px #0000000a}
+.product-body p,.bio,.principles p,.section-head p,.approach .lead,.journey-item span{color:#55524c}
+.product-status{color:#6b6458}.product-status:before{border-color:#b39a63;background:#f4ecda}
+.product summary,.textlink,.product-kind,.small{color:var(--green)}
+.hero .small,.contact .small,.map-top .small{color:var(--sage)}
+.product details{border-color:#ece8df}
+.schema-preview{background:#fff;border-color:#cdbb92;box-shadow:0 7px 15px #00000014}
+.schema-branch:before,.schema-branch:after{border-color:#c9a96e}
+.schema-branch span{background:#faf6ec;border-color:#e6d9b8}
+.visual.reference{color:#3a3122}.visual.research{color:#2a2a2a}
+.manga-preview{background:#0e0e10;border-color:#c9a96e55}
+.manga-panel{background:radial-gradient(ellipse at 50% 60%,#8a7a55 0%,#3a342a 29%,#151515 62%,#0e0e0e 100%);border-color:#c9a96e44}
+.manga-panel:before{border-color:#d9c08a;background:linear-gradient(#a8946a,#2a251c);box-shadow:0 0 25px #e8d3a040}
+.manga-panel:after{background:linear-gradient(120deg,#e8d3a026,#c9a96e40);border-color:#c9a96e88}
+.dialogue{background:#f3ecdc;color:#1a1712}
+.dx-demo{background:#fff;border-color:#ddd6c6}
+.journey-item strong,.founder-id h3{color:#141416}.founder-id p{color:#8a6d3b}
+.journey-item:last-child:after{background:#c9a96e;border-color:#c9a96e}.journey-item:after{background:#fff}
+.author-mark{box-shadow:0 0 0 6px #fafaf8,0 0 0 7px #c9a96e88,0 18px 40px #00000033}
+.section-head h2 em,.approach h2 em{color:#9a7a3e}
+.principles li:first-child,.principles li{border-color:#e2dccd}
+.contact-actions a:hover{border-color:#c9a96e;background:#c9a96e14}
+.hero-foot i{background:var(--gold)}
+::selection{background:#c9a96e;color:#0a0a0b}
+.nav-links a:not(.nav-contact):after{background:var(--gold)}
+.nav-contact,.cta.outline{border-color:#c9a96e88!important}
+a:focus-visible,summary:focus-visible{outline-color:#c9a96e}
+.map-node.final{background:#c9a96e12;border-color:#c9a96e66}.map-node.final:before{box-shadow:0 0 0 4px #141416;animation-name:pulsegold}
+@keyframes pulsegold{0%{box-shadow:0 0 0 4px #141416,0 0 0 4px #c9a96e99}100%{box-shadow:0 0 0 4px #141416,0 0 0 16px #c9a96e00}}
 </style>
 </head>
 <body>
