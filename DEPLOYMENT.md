@@ -1,11 +1,9 @@
 # Website preview
 
-The company website is a static site in `index.html`. No build step is required.
+The website is a static page in `index.html`. No build step is required. The repository is connected to the existing `jshenclinicaltechnologiesllc` Cloudflare Worker. `wrangler.jsonc` configures its static assets and branch previews; `.assetsignore` excludes repository documentation and configuration from the website assets.
 
-## Cloudflare Pages deployment
+The production workers.dev URL is disabled in the configuration. Review the site and preview deployment before enabling an address or connecting the public domain.
 
-Connect this repository in Cloudflare Pages. For a static site, select no framework, leave the build command empty, and use the repository root as the build output directory. Preview the deployment before connecting the public domain.
-
-For the root domain `jshenclinical.com`, Cloudflare Pages requires the domain to be configured as a Cloudflare zone with Cloudflare nameservers. Before changing nameservers, inventory and reproduce all existing DNS records, including email records (MX, SPF, DKIM, DMARC and mail-host records). Verify business email before and after the change. Domain registration can remain with the existing registrar.
+Before changing domain nameservers or DNS, inventory and reproduce all existing DNS records, including email records (MX, SPF, DKIM, DMARC and mail-host records). Verify business email before and after the change. Domain registration can remain with the existing registrar.
 
 Review all copy, links, product descriptions and contact details before launch.
