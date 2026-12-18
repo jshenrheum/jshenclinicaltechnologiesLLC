@@ -136,6 +136,69 @@ h1,h2,h3{font-variation-settings:"opsz" 144;font-weight:350;letter-spacing:-.018
 a:focus-visible,summary:focus-visible{outline-color:#c9a96e}
 .map-node.final{background:#c9a96e12;border-color:#c9a96e66}.map-node.final:before{box-shadow:0 0 0 4px #141416;animation-name:pulsegold}
 @keyframes pulsegold{0%{box-shadow:0 0 0 4px #141416,0 0 0 4px #c9a96e99}100%{box-shadow:0 0 0 4px #141416,0 0 0 16px #c9a96e00}}
+/* ---- Spacious layer: room to breathe ---- */
+body{line-height:1.7}
+section{padding:clamp(110px,13vw,176px) 0}
+.container{width:min(1160px,100% - 96px)}
+.nav{min-height:96px}
+.hero-grid{min-height:min(820px,92vh);padding:clamp(80px,9vw,130px) 0 clamp(96px,10vw,150px);gap:clamp(48px,8vw,128px)}
+.hero-copy .small{margin-bottom:34px}
+.hero-copy p{margin:36px 0 48px;max-width:32rem;line-height:1.8}
+.actions{gap:16px}
+.reasoning-map{padding:36px}.map-nodes{gap:16px;margin-top:28px}.map-node{padding:18px 20px}
+.marquee{padding:30px 0}.marquee-track{animation-duration:70s;gap:80px;font-size:clamp(1.15rem,2vw,1.6rem);opacity:.85}.marquee-track span{gap:80px}
+.hero-copy h1 em{animation-duration:14s}
+.reasoning-map{animation-duration:14s}
+.section-head{margin-bottom:clamp(56px,7vw,88px);gap:64px}
+.section-head .small{margin-bottom:20px}
+.section-head p{line-height:1.8}
+.product-grid{gap:clamp(24px,3vw,40px)}
+.product-body{padding:34px 34px 28px}
+.product-body p{margin-top:18px;line-height:1.75}
+.product-status{margin-top:26px}
+.product details{margin-top:28px;padding-top:20px}
+.approach-grid{gap:clamp(56px,9vw,128px)}
+.approach h2{margin:20px 0 28px}
+.approach .lead{line-height:1.8}
+.principles li{padding:34px 0;gap:24px}
+.principles h3{margin-bottom:12px}
+.founder-grid{gap:clamp(56px,9vw,128px)}
+.founder-id{margin:32px 0 36px;gap:26px}
+.bio{line-height:1.8}.bio+.bio{margin-top:20px}
+.journey-item{padding:26px 0;gap:6px}
+.contact{padding:clamp(110px,13vw,176px) 0 40px}
+.contact-grid{gap:clamp(56px,9vw,128px)}
+.contact p{margin-top:28px;line-height:1.8}
+.contact-actions{gap:18px}.contact-actions a{padding:22px 24px}
+.footer{margin-top:clamp(96px,11vw,150px);padding-top:30px}
+.reveal{transition-duration:1.4s}
+@media(max-width:800px){
+ .container{width:calc(100% - 48px)}
+ section{padding:104px 0}
+ .contact{padding:104px 0 32px}
+ .nav{padding:24px 0 20px;gap:18px}
+ .hero-grid{min-height:0;padding:64px 0 80px;gap:64px}
+ .hero-copy .small{margin-bottom:26px}
+ .hero-copy p{margin:28px 0 40px}
+ .reasoning-map{padding:26px 22px}
+ .section-head{margin-bottom:52px}.section-head p{margin-top:20px}
+ .product-grid{gap:32px}
+ .product-body{padding:28px 26px 24px}
+ .visual{min-height:250px;padding:24px}
+ .approach-grid,.founder-grid,.contact-grid{gap:56px}
+ .principles li{padding:30px 0}
+ .journey-item{padding:22px 0}
+ .footer{margin-top:88px}
+ .marquee{padding:22px 0}
+}
+@media(max-width:520px){
+ .container{width:calc(100% - 44px)}
+ .product{display:flex}
+ .visual{height:auto;min-height:250px}
+ .hero-copy h1{font-size:clamp(2.7rem,11.5vw,3.6rem)}
+ h2{font-size:clamp(2.1rem,9vw,2.7rem)}
+ .hero-foot{display:none}
+}
 </style>
 </head>
 <body>
@@ -143,10 +206,10 @@ a:focus-visible,summary:focus-visible{outline-color:#c9a96e}
 <header class="hero" id="top"><span class="glow a"></span><span class="glow b"></span><span class="glow c"></span><div class="container">
 <nav class="nav" aria-label="Main navigation"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i></span><span class="brand-text">JShen Clinical<span>Technologies</span></span></a><div class="nav-links"><a href="#platforms">Platforms</a><a href="#approach">Our approach</a><a href="#founder">Founder</a><a class="nav-contact" href="#contact">Contact</a></div></nav>
 <div class="hero-grid">
-<div class="hero-copy"><div class="small">Clinician-founded technology</div><h1>Clinical reasoning, <em>made visible.</em></h1><p>We build clinical tools, immersive learning experiences, and methods for evaluating how physicians and AI systems think.</p><div class="actions"><a class="cta" href="#platforms">Explore our work<span class="arrow" aria-hidden="true">→</span></a><a class="cta outline" href="#contact">Work with us</a></div></div>
+<div class="hero-copy"><div class="small">Clinician-founded technology</div><h1>Clinical reasoning, <em>made visible.</em></h1><p>Clinical tools. Immersive learning. New ways to measure how physicians and AI systems think.</p><div class="actions"><a class="cta" href="#platforms">Explore our work<span class="arrow" aria-hidden="true">→</span></a><a class="cta outline" href="#contact">Work with us</a></div></div>
 <div class="reasoning-map" aria-label="Our three areas of work and their shared purpose">
 <div class="map-top"><span class="small">The JShen Clinical ecosystem</span><span class="map-glyph" aria-hidden="true">◇</span></div>
-<div class="map-nodes"><div class="map-node"><strong>Clinical practice</strong><span>Tools that support thinking at the point of care.</span></div><div class="map-node"><strong>Medical education</strong><span>Experiences that reveal how reasoning unfolds.</span></div><div class="map-node"><strong>Reasoning research</strong><span>Methods that evaluate the process, not just the answer.</span></div><div class="map-node final"><strong>Better clinical reasoning</strong><span>A shared mission across all three.</span></div></div>
+<div class="map-nodes"><div class="map-node"><strong>Clinical practice</strong><span>Sharper thinking. Right at the bedside.</span></div><div class="map-node"><strong>Medical education</strong><span>Reasoning, revealed as it unfolds.</span></div><div class="map-node"><strong>Reasoning research</strong><span>Judge the process. Not just the answer.</span></div><div class="map-node final"><strong>Better clinical reasoning</strong><span>One mission. All three.</span></div></div>
 </div>
 </div>
 
@@ -154,16 +217,16 @@ a:focus-visible,summary:focus-visible{outline-color:#c9a96e}
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Clinical practice</span><span>Medical education</span><span>Reasoning research</span><span>Better clinical reasoning</span><span>Clinical practice</span><span>Medical education</span><span>Reasoning research</span><span>Better clinical reasoning</span></div></div></header>
 <main>
 <section class="products" id="platforms"><div class="container">
-<div class="section-head reveal"><div><p class="small">Our platforms</p><h2>Three expressions of <em>one mission.</em></h2></div><p>From clinical reference to experiential education and AI evaluation, each project makes a different part of clinical reasoning more accessible.</p></div>
+<div class="section-head reveal"><div><p class="small">Our platforms</p><h2>Three expressions of <em>one mission.</em></h2></div><p>Clinical reference. Experiential education. AI evaluation. Each one opens clinical reasoning a little wider.</p></div>
 <div class="product-grid">
-<article class="product reveal"><div class="visual reference" aria-label="Illustrative diagnostic schema preview"><div class="visual-caption"><i></i> Clinical reference · concept preview</div><div class="schema-preview"><div class="schema-title">Joint pain</div><div class="schema-branch"><span>Inflammatory</span><span>Non-inflammatory</span></div><div style="margin-top:10px;font-size:.72rem;color:#667b6c">Pattern recognition · diagnostic pathways</div></div></div><div class="product-body"><div class="product-kind">Clinical tools</div><h3>RheumDx</h3><p>A clinician-facing rheumatology reference for diagnostic schemas, disease mimics, medication safety and classification criteria.</p><div class="product-status">Early testing</div><details><summary>Explore RheumDx</summary><ul><li>Diagnostic pathways and mimics</li><li>Medication and safety reference tools</li><li>Classification criteria and calculators</li></ul><a class="textlink" href="mailto:jzs@jshenclinical.com?subject=RheumDx%20inquiry">Ask about early access</a></details></div></article>
-<article class="product reveal"><div class="visual education" aria-label="Illustrative visual narrative concept"><div class="visual-caption"><i></i> Interactive case · concept preview</div><div class="manga-preview"><div class="manga-panel"></div><div class="manga-text">The clues do not tell the whole story.<div class="dialogue">What do you need to know next?</div></div></div></div><div class="product-body"><div class="product-kind">Medical education</div><h3>MangaVMR</h3><p>Story-driven clinical cases that invite learners to investigate, question and reason through a diagnosis as it unfolds.</p><div class="product-status">Interactive case experience</div><details><summary>Explore MangaVMR</summary><ul><li>Clinical mysteries with narrative immersion</li><li>Interactive exploration of evidence</li><li>Reflection on the diagnostic journey</li></ul><a class="textlink" href="https://mangavmr.jshenrheum.workers.dev/#library" target="_blank" rel="noopener noreferrer">Visit MangaVMR</a></details></div></article>
-<article class="product reveal"><div class="visual research" aria-label="Illustrative reasoning evaluation dimensions"><div class="visual-caption"><i></i> Reasoning evaluation · concept preview</div><div class="dx-demo"><div style="font-family:var(--serif);font-size:1.06rem">Reasoning profile</div><div class="dx-row"><span>Process quality</span><span class="dx-track"><i style="width:78%"></i></span></div><div class="dx-row"><span>Factual fidelity</span><span class="dx-track"><i style="width:91%"></i></span></div><div class="dx-row"><span>Uncertainty</span><span class="dx-track"><i class="alt" style="width:62%"></i></span></div><div class="dx-note">Illustrative, not actual benchmark results</div></div></div><div class="product-body"><div class="product-kind">Reasoning research</div><h3>DX-RATIO</h3><p>A developing framework to evaluate clinical reasoning in physicians and AI systems independently of diagnostic accuracy.</p><div class="product-status">In development</div><details><summary>Explore DX-RATIO</summary><ul><li>Process-based evaluation</li><li>Factual fidelity and uncertainty</li><li>Reasoning quality beyond the final answer</li></ul><a class="textlink" href="mailto:jzs@jshenclinical.com?subject=DX-RATIO%20research%20inquiry">Discuss research collaboration</a></details></div></article>
+<article class="product reveal"><div class="visual reference" aria-label="Illustrative diagnostic schema preview"><div class="visual-caption"><i></i> Clinical reference · concept preview</div><div class="schema-preview"><div class="schema-title">Joint pain</div><div class="schema-branch"><span>Inflammatory</span><span>Non-inflammatory</span></div><div style="margin-top:10px;font-size:.72rem;color:#667b6c">Pattern recognition · diagnostic pathways</div></div></div><div class="product-body"><div class="product-kind">Clinical tools</div><h3>RheumDx</h3><p>A clinician-facing rheumatology reference. Diagnostic schemas. Disease mimics. Medication safety. Classification criteria.</p><div class="product-status">Early testing</div><details><summary>Explore RheumDx</summary><ul><li>Diagnostic pathways and mimics</li><li>Medication and safety reference tools</li><li>Classification criteria and calculators</li></ul><a class="textlink" href="mailto:jzs@jshenclinical.com?subject=RheumDx%20inquiry">Ask about early access</a></details></div></article>
+<article class="product reveal"><div class="visual education" aria-label="Illustrative visual narrative concept"><div class="visual-caption"><i></i> Interactive case · concept preview</div><div class="manga-preview"><div class="manga-panel"></div><div class="manga-text">The clues? Not the whole story.<div class="dialogue">What's next?</div></div></div></div><div class="product-body"><div class="product-kind">Medical education</div><h3>MangaVMR</h3><p>Story-driven clinical cases. Investigate. Question. Reason. Watch the diagnosis unfold.</p><div class="product-status">Interactive case experience</div><details><summary>Explore MangaVMR</summary><ul><li>Clinical mysteries. Narrative immersion.</li><li>Interactive evidence exploration</li><li>Diagnostic journey, reflected</li></ul><a class="textlink" href="https://mangavmr.jshenrheum.workers.dev/#library" target="_blank" rel="noopener noreferrer">Visit MangaVMR</a></details></div></article>
+<article class="product reveal"><div class="visual research" aria-label="Illustrative reasoning evaluation dimensions"><div class="visual-caption"><i></i> Reasoning evaluation · concept preview</div><div class="dx-demo"><div style="font-family:var(--serif);font-size:1.06rem">Reasoning profile</div><div class="dx-row"><span>Process quality</span><span class="dx-track"><i style="width:78%"></i></span></div><div class="dx-row"><span>Factual fidelity</span><span class="dx-track"><i style="width:91%"></i></span></div><div class="dx-row"><span>Uncertainty</span><span class="dx-track"><i class="alt" style="width:62%"></i></span></div><div class="dx-note">Illustrative, not actual benchmark results</div></div></div><div class="product-body"><div class="product-kind">Reasoning research</div><h3>DX-RATIO</h3><p>A developing framework. It measures how physicians and AI systems reason. Accuracy aside.</p><div class="product-status">In development</div><details><summary>Explore DX-RATIO</summary><ul><li>Process-based evaluation</li><li>Factual fidelity and uncertainty</li><li>Reasoning quality. Beyond the final answer.</li></ul><a class="textlink" href="mailto:jzs@jshenclinical.com?subject=DX-RATIO%20research%20inquiry">Discuss research collaboration</a></details></div></article>
 </div>
 </div></section>
-<section class="approach" id="approach"><div class="container approach-grid"><div><p class="small" style="color:var(--green)">Our approach</p><h2>The journey matters as much as the <em>destination.</em></h2><p class="lead">A correct diagnosis is valuable. Understanding how we arrived there helps us teach, improve, and evaluate clinical judgment more honestly.</p></div><ul class="principles"><li class="reveal"><i></i><div><h3>Reasoning over answers</h3><p>Make the diagnostic process observable, rather than judging it by the final answer alone.</p></div></li><li class="reveal"><i></i><div><h3>Honest uncertainty</h3><p>Distinguish what we know from what we suspect. Embrace the need to revise our thinking when evidence changes.</p></div></li><li class="reveal"><i></i><div><h3>Designed for real clinical practice</h3><p>Ground our work in difficult presentations, clinical workflows, and the needs of learners and practicing physicians.</p></div></li></ul></div></section>
-<section class="founder" id="founder"><div class="container founder-grid"><div><p class="small" style="color:var(--green)">The founder</p><div class="founder-id"><div class="author-mark" aria-hidden="true">JS</div><div><h3>Jeffrey Shen, MD</h3><p>Founder · Rheumatologist · Clinical educator</p></div></div><p class="bio">Jeffrey's work bridges clinical medicine, diagnostic reasoning, education and technology. His clinical interests include neurosarcoidosis, systemic rheumatic disease affecting the nervous system, and inflammatory eye disease.</p><p class="bio">Through JShen Clinical Technologies, he is building the tools and learning experiences he wanted as a practicing clinician and educator.</p></div><div class="journey reveal" aria-label="Founder professional journey"><div class="journey-item"><strong>Internal medicine</strong><span>University of Alabama at Birmingham</span></div><div class="journey-item"><strong>Rheumatology fellowship and faculty</strong><span>Duke University</span></div><div class="journey-item"><strong>Clinical practice and medical education</strong><span>Rheumatology · Clinical Problem Solvers</span></div><div class="journey-item"><strong>JShen Clinical Technologies LLC</strong><span>Clinician-founded technology and research</span></div></div></div></section>
-<section class="contact" id="contact"><span class="glow a"></span><div class="container"><div class="contact-grid"><div><p class="small">Let's collaborate</p><h2>Better questions begin together.</h2><p>For clinicians, educators, researchers, and technology teams interested in building and evaluating better ways to reason.</p></div><div class="contact-actions"><a href="mailto:jzs@jshenclinical.com?subject=Clinical%20tools%20inquiry"><strong>Clinical tools &amp; early access</strong><span>For clinicians and medical learners</span></a><a href="mailto:jzs@jshenclinical.com?subject=Research%20and%20education%20collaboration"><strong>Research &amp; education partnerships</strong><span>For educators, research groups, and AI teams</span></a><a href="mailto:jzs@jshenclinical.com"><strong>jzs@jshenclinical.com</strong><span>General inquiries</span></a></div></div><footer class="footer"><span>© 2026 JShen Clinical Technologies LLC</span><span>Clinical support and educational resources. Not a substitute for clinical judgment.</span></footer></div></section>
+<section class="approach" id="approach"><div class="container approach-grid"><div><p class="small" style="color:var(--green)">Our approach</p><h2>The journey matters. As much as the <em>destination.</em></h2><p class="lead">A correct diagnosis is valuable. How we got there? That teaches. Improves. Keeps judgment honest.</p></div><ul class="principles"><li class="reveal"><i></i><div><h3>Reasoning over answers</h3><p>Make the process visible. The answer alone isn't enough.</p></div></li><li class="reveal"><i></i><div><h3>Honest uncertainty</h3><p>Know what we know. Name what we suspect. Revise when the evidence changes.</p></div></li><li class="reveal"><i></i><div><h3>Real clinical practice</h3><p>Hard presentations. Real workflows. Learners and practicing physicians.</p></div></li></ul></div></section>
+<section class="founder" id="founder"><div class="container founder-grid"><div><p class="small" style="color:var(--green)">The founder</p><div class="founder-id"><div class="author-mark" aria-hidden="true">JS</div><div><h3>Jeffrey Shen, MD</h3><p>Founder · Rheumatologist · Clinical educator</p></div></div><p class="bio">Jeffrey bridges clinical medicine, diagnostic reasoning, education and technology. Clinical interests: neurosarcoidosis, systemic rheumatic disease affecting the nervous system, inflammatory eye disease.</p><p class="bio">JShen Clinical Technologies builds the tools he always wanted. As a clinician. As an educator.</p></div><div class="journey reveal" aria-label="Founder professional journey"><div class="journey-item"><strong>Internal medicine</strong><span>University of Alabama at Birmingham</span></div><div class="journey-item"><strong>Rheumatology fellowship and faculty</strong><span>Duke University</span></div><div class="journey-item"><strong>Clinical practice and medical education</strong><span>Rheumatology · Clinical Problem Solvers</span></div><div class="journey-item"><strong>JShen Clinical Technologies LLC</strong><span>Clinician-founded technology and research</span></div></div></div></section>
+<section class="contact" id="contact"><span class="glow a"></span><div class="container"><div class="contact-grid"><div><p class="small">Let's collaborate</p><h2>Better questions begin together.</h2><p>Clinicians. Educators. Researchers. Technology teams. Building better ways to reason.</p></div><div class="contact-actions"><a href="mailto:jzs@jshenclinical.com?subject=Clinical%20tools%20inquiry"><strong>Clinical tools &amp; early access</strong><span>Clinicians and medical learners</span></a><a href="mailto:jzs@jshenclinical.com?subject=Research%20and%20education%20collaboration"><strong>Research &amp; education partnerships</strong><span>Educators, research groups, AI teams</span></a><a href="mailto:jzs@jshenclinical.com"><strong>jzs@jshenclinical.com</strong><span>General inquiries</span></a></div></div><footer class="footer"><span>© 2026 JShen Clinical Technologies LLC</span><span>Clinical support and educational resources. Not a substitute for clinical judgment.</span></footer></div></section>
 </main>
 <script>
 (()=>{const bar=document.querySelector('.topbar'),hero=document.querySelector('.hero');
