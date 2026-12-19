@@ -271,3 +271,8 @@ section{padding:clamp(110px,13vw,176px) 0}
 @keyframes ruledraw{from{transform:scaleX(0)}}
 @keyframes rulegem{from{opacity:0;transform:rotate(45deg) scale(.4)}}
 @media(max-width:800px){.hero-grid{padding-bottom:64px}.hero-rule{width:calc(100% - 48px);gap:16px;padding-bottom:40px}}
+/* ---- Dark sections: a visible navy-to-black fade ---- */
+.hero{background:radial-gradient(ellipse 60% 45% at 88% 12%,#1b2f66 0%,#1b2f6600 70%),linear-gradient(180deg,#14275a 0%,#0c1a40 30%,#060d22 62%,#020409 88%,#010205 100%)}
+.hero .glow.a{background:#1d3270;opacity:.45}.hero .glow.b{background:#010205;opacity:.6}
+.contact{background:radial-gradient(ellipse 55% 45% at 92% 100%,#c9a96e14 0%,#c9a96e00 70%),linear-gradient(180deg,#14275a 0%,#0c1a40 28%,#060d22 58%,#020409 85%,#010205 100%)}
+.contact .glow.a{top:-220px;bottom:auto;left:-160px;background:#1d3270;opacity:.4}
