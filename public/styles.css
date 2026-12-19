@@ -276,3 +276,7 @@ section{padding:clamp(110px,13vw,176px) 0}
 .hero .glow.a{background:#1d3270;opacity:.45}.hero .glow.b{background:#010205;opacity:.6}
 .contact{background:radial-gradient(ellipse 55% 45% at 92% 100%,#c9a96e14 0%,#c9a96e00 70%),linear-gradient(180deg,#14275a 0%,#0c1a40 28%,#060d22 58%,#020409 85%,#010205 100%)}
 .contact .glow.a{top:-220px;bottom:auto;left:-160px;background:#1d3270;opacity:.4}
+/* ---- Ecosystem: the open row's diamond fills gold ---- */
+.map-node:before,.map-node.final:before{background:#081024;border-color:#cfb37a;animation:none;transition:background .5s ease,border-color .5s ease}
+.map-node.open:before{background:#c9a96e;border-color:#c9a96e;animation:pulsegold 1.8s .1s ease-out 1}
+
