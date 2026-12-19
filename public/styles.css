@@ -279,4 +279,13 @@ section{padding:clamp(110px,13vw,176px) 0}
 /* ---- Ecosystem: the open row's diamond fills gold ---- */
 .map-node:before,.map-node.final:before{background:#081024;border-color:#cfb37a;animation:none;transition:background .5s ease,border-color .5s ease}
 .map-node.open:before{background:#c9a96e;border-color:#c9a96e;animation:pulsegold 1.8s .1s ease-out 1}
+/* ---- Living background: navy and black slowly drift into each other ---- */
+.hero .glow,.contact .glow{display:none}
+.contact{position:relative;overflow:hidden;isolation:isolate}
+.aurora{position:absolute;inset:-30%;z-index:-1;pointer-events:none;will-change:transform,opacity;
+ background:radial-gradient(38% 26% at 28% 24%,#20387d 0%,#20387d00 72%),radial-gradient(34% 24% at 76% 40%,#0e2160 0%,#0e216000 72%),radial-gradient(60% 30% at 50% 94%,#010205 0%,#01020500 72%),radial-gradient(22% 18% at 66% 22%,#c9a96e0f 0%,#c9a96e00 70%);
+ animation:aurora 26s ease-in-out infinite alternate}
+.aurora:after{content:"";position:absolute;inset:0;background:radial-gradient(34% 26% at 72% 28%,#010205cc 0%,#01020500 70%),radial-gradient(30% 22% at 24% 46%,#16296a 0%,#16296a00 70%);animation:aurora2 34s ease-in-out infinite alternate;will-change:transform,opacity}
+@keyframes aurora{0%{transform:translate3d(-5%,-3%,0) rotate(0) scale(1);opacity:.7}50%{transform:translate3d(4%,3%,0) rotate(7deg) scale(1.08);opacity:1}100%{transform:translate3d(-2%,5%,0) rotate(-5deg) scale(1.03);opacity:.8}}
+@keyframes aurora2{0%{transform:translate3d(6%,4%,0) scale(1.05);opacity:.9}50%{transform:translate3d(-5%,-2%,0) scale(.96);opacity:.55}100%{transform:translate3d(3%,-5%,0) scale(1.1);opacity:1}}
 
